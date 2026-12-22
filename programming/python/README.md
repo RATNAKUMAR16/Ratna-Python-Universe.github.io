@@ -16,7 +16,7 @@ Python 3.10+; no third-party packages are required for these exercises.
 Examples use small input values and explicit functions; errors are reported rather than silently skipped.
 
 ## Implementation
-See `src/fundamentals.py` and the CSV-oriented practical projects under `../.. /projects` (navigate from the repository root for the exact links).
+The core examples are in `src/fundamentals.py`; practical Python projects are listed in the repository root README.
 
 ## Execution Instructions
 From the repository root run `python programming/python/examples/demo.py` and `python programming/python/test_fundamentals.py`.

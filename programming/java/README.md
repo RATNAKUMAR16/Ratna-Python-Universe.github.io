@@ -1,10 +1,10 @@
 # Java Programming Practice
 
 ## Project Description
-Practice core Java syntax and object-oriented programming with small, compilable examples.
+Practice Java syntax, object-oriented design, collections, exceptions, file handling, and basic algorithms.
 
 ## Objective
-Demonstrate classes, objects, encapsulation, methods, collections, and exception handling.
+Demonstrate core language features in small, compilable examples.
 
 ## Technologies Used
 Java 17+ and the standard library.
@@ -13,22 +13,22 @@ Java 17+ and the standard library.
 JDK 17 or later.
 
 ## Working Principle
-Examples define small domain objects and validate inputs at their boundaries; no external services are used.
+Examples use explicit validation, private object state, and standard library collections and file APIs.
 
 ## Implementation
-`src/ProgrammingBasics.java` covers collections and exceptions; practical Java applications are in the repository's `projects` folder.
+`ProgrammingBasics.java` demonstrates collections; `OopExamples.java` covers abstraction, inheritance, polymorphism, and exception handling; `ArrayAlgorithms.java` implements insertion sort and binary search; `FileLineCount.java` demonstrates file handling.
 
 ## Execution Instructions
-Compile from repository root with `javac -d /tmp/java-classes programming/java/src/ProgrammingBasics.java`, then run `java -cp /tmp/java-classes ProgrammingBasics`.
+From the repository root, compile with `javac -d /tmp/java-classes programming/java/src/*.java`, then run `java -cp /tmp/java-classes ProgrammingBasics`, `OopExamples`, or `ArrayAlgorithms`.
 
 ## Circuit Diagram
-Not applicable: these are Java software exercises.
+Not applicable: these are Java software examples.
 
 ## Results and Output
-The program prints the size and contents of a small in-memory list. The data are part of the example.
+Each example prints values computed from its inline inputs. No external records or engineering measurements are used.
 
 ## Applications
-Java fundamentals and reusable command-line utilities.
+Java fundamentals and preparation for command-line engineering utilities.
 
 ## Future Improvements
-Add focused examples for inheritance, interfaces, file handling, and data structures.
+Add focused unit tests and examples for interfaces, generics, and collection complexity.
