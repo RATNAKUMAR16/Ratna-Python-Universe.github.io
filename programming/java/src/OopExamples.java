@@ -28,7 +28,7 @@ public final class OopExamples {
             List<Shape> shapes = new ArrayList<>();
             shapes.add(new Rectangle(parsePositive("3"), parsePositive("4")));
             for (Shape shape : shapes) System.out.println("area=" + shape.area());
-        } catch (NumberFormatException | IllegalArgumentException error) {
+        } catch (IllegalArgumentException error) {
             System.err.println("Invalid example input: " + error.getMessage());
         }
     }
