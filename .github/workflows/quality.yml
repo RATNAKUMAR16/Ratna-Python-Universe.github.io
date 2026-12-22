@@ -3,29 +3,34 @@ on:
   push:
   pull_request:
   workflow_dispatch:
+permissions:
+  contents: read
 jobs:
   python:
+    timeout-minutes: 10
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          python-version: "3.12"
       - run: python -m compileall -q programming/python projects scripts
       - run: find . -name 'test_*.py' -print0 | xargs -0 -n1 python
       - run: python scripts/check_markdown.py
       - run: python scripts/check_matlab_docs.py
   c:
+    timeout-minutes: 10
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: find programming/c projects/c-score-utility -name '*.c' -print0 | while IFS= read -r -d '' file; do gcc -std=c17 -Wall -Wextra -Werror -fsyntax-only "$file"; done
+      - run: find programming/c projects/c-score-utility -name '*.c' -print0 | while IFS= read -r -d ' ' file; do gcc -std=c17 -Wall -Wextra -Werror -fsyntax-only '$file'; done
   java:
+    timeout-minutes: 10
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: '17'
+          java-version: "17"
       - run: mkdir -p /tmp/java-classes && javac -d /tmp/java-classes $(find programming/java projects/java-student-utility -name '*.java')
