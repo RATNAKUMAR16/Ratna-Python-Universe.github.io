@@ -19,7 +19,7 @@ The ideal divider equation is `Vout = Vin * Rbottom/(Rtop+Rbottom)`. The power h
 `src/calculator.py` contains pure functions with positive-resistance validation.
 
 ## Execution Instructions
-Run `python projects/engineering-calculator/src/calculator.py` or `python projects/engineering-calculator/test_calculator.py` from the repository root.
+Run `python projects/engineering-calculator/src/calculator.py` or `python projects/engineering-calculator/tests/test_calculator.py` from the repository root.
 
 ## Circuit Diagram
 `Vin -> Rtop -> Vout -> Rbottom -> ground`; the output is unloaded in the model.

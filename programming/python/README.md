@@ -19,7 +19,7 @@ Examples use small input values and explicit functions; errors are reported rath
 The core examples are in `src/fundamentals.py`; practical Python projects are listed in the repository root README.
 
 ## Execution Instructions
-From the repository root run `python programming/python/examples/demo.py` and `python programming/python/test_fundamentals.py`.
+From the repository root run `python programming/python/examples/demo.py` and `python programming/python/tests/test_fundamentals.py`.
 
 ## Circuit Diagram
 Not applicable: these are programming exercises.
